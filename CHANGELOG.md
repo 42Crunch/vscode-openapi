@@ -1,6 +1,6 @@
 # Changelog
 
-## Version 5.12.0 (December 4, 2026)
+## Version 5.12.0 (December 16, 2026)
 
 - Add config option for switching off limit of items in sample arrays for Scan configuration
 - Fix issue with YAML to JSON conversion handling of leading zeroes in numbers
